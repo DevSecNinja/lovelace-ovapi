@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/DevSecNinja/lovelace-ovapi/compare/v0.2.0...v0.2.1) (2026-12-07)
+
+
+### 🐛 Bug Fixes
+
+* **ci:** drop the workflow-level write grant from config-sync ([#110](https://github.com/DevSecNinja/lovelace-ovapi/issues/110)) ([d600af5](https://github.com/DevSecNinja/lovelace-ovapi/commit/d600af5bbc0cc1772f70344ab83748a3df95f75b))
+
 ## [0.2.0](https://github.com/DevSecNinja/lovelace-ovapi/compare/v0.1.0...v0.2.0) (2026-11-08)
 
 
