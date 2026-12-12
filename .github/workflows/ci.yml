@@ -19,7 +19,7 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: DevSecNinja/.github/.github/workflows/lint.yml@24acc67adf1be33089e73b2fdbdb4be8c12d145b # v3.2.0
+    uses: DevSecNinja/.github/.github/workflows/lint.yml@9ff5eeebf97f7884479f42fc4b7aa9622604f85a # v6.0.1
     with:
       # renovate: datasource=github-releases depName=jdx/mise
       mise-version: "2026.10.19"
@@ -83,7 +83,7 @@ jobs:
       - run: mise run test
       - name: Publish test results
         if: always()
-        uses: DevSecNinja/.github/actions/test-report@5452dbd33d61b4fc58b1780f57e0b60ff131be75 # v4.10.0
+        uses: DevSecNinja/.github/actions/test-report@9ff5eeebf97f7884479f42fc4b7aa9622604f85a # v6.0.1
         with:
           paths: test-results.xml
           title: vitest (Node ${{ matrix.node }})
