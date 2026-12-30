@@ -250,7 +250,7 @@ Do not attach live source payloads when reporting a problem; use synthetic examp
 
 Tools and the minimum mise version are declared in `.mise.toml`; packages are
 locked in `package-lock.json`. The supported build Node range is `package.json`
-`engines.node` (Node 24); CI tests its minimum and the exact development pin.
+`engines.node`; CI tests its minimum and the exact development pin.
 This build-tool requirement does not change browser or Home Assistant support.
 No global tool defaults are changed.
 The same CI gates run for pull requests and pushes to `main`.
