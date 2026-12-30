@@ -30,6 +30,23 @@ test("frontend CI jobs are named by runtime role so required checks survive Node
   );
 });
 
+test("a second locked playwright-core copy fails before browser test types do", () => {
+  const s = structuredClone(baseline);
+  s.lock.packages["node_modules/playwright/node_modules/playwright-core"] = {
+    version: "0.0.1",
+  };
+  assert.throws(
+    () => checkVersions(s, runtime),
+    /Lock exactly one playwright-core matching @playwright\/test/,
+  );
+  const unpinned = structuredClone(baseline);
+  delete unpinned.pkg.overrides;
+  assert.throws(
+    () => checkVersions(unpinned, runtime),
+    /Override playwright-core/,
+  );
+});
+
 test("CI runs the same jobs for pull requests and pushes to main", () => {
   assert.ok(Object.hasOwn(baseline.ci.on, "pull_request"));
   assert.deepEqual(baseline.ci.on.push.branches, ["main"]);
