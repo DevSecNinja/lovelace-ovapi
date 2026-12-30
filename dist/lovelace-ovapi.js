@@ -28,7 +28,6 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 */
-//#region node_modules/@lit/reactive-element/css-tag.js
 var e = globalThis, t = e.ShadowRoot && (e.ShadyCSS === void 0 || e.ShadyCSS.nativeShadow) && "adoptedStyleSheets" in Document.prototype && "replace" in CSSStyleSheet.prototype, n = Symbol(), r = /* @__PURE__ */ new WeakMap(), i = class {
 	constructor(e, t, r) {
 		if (this._$cssResult$ = !0, r !== n) throw Error("CSSResult is not constructable. Use `unsafeCSS` or `css` instead.");
@@ -282,8 +281,6 @@ var v = class extends HTMLElement {
 	firstUpdated(e) {}
 };
 v.elementStyles = [], v.shadowRootOptions = { mode: "open" }, v[g("elementProperties")] = /* @__PURE__ */ new Map(), v[g("finalized")] = /* @__PURE__ */ new Map(), ne?.({ ReactiveElement: v }), (h.reactiveElementVersions ??= []).push("2.1.2");
-//#endregion
-//#region node_modules/lit-html/lit-html.js
 var ae = globalThis, oe = (e) => e, y = ae.trustedTypes, se = y ? y.createPolicy("lit-html", { createHTML: (e) => e }) : void 0, b = "$lit$", x = `lit$${Math.random().toFixed(9).slice(2)}$`, S = "?" + x, ce = `<${S}>`, C = document, w = () => C.createComment(""), T = (e) => e === null || typeof e != "object" && typeof e != "function", E = Array.isArray, le = (e) => E(e) || typeof e?.[Symbol.iterator] == "function", ue = "[ 	\n\f\r]", D = /<(?:(!--|\/[^a-zA-Z])|(\/?[a-zA-Z][^>\s]*)|(\/?$))/g, de = /-->/g, fe = />/g, O = RegExp(`>|${ue}(?:([^\\s"'>=/]+)(${ue}*=${ue}*(?:[^ \t\n\f\r"'\`<>=]|("|')|))|$)`, "g"), pe = /'/g, me = /"/g, he = /^(?:script|style|textarea|title)$/i, k = ((e) => (t, ...n) => ({
 	_$litType$: e,
 	strings: t,
@@ -639,8 +636,6 @@ function je(e, t, n) {
 		...Object.hasOwn(r, "coverage") ? { coverage: ke(r.coverage, r.status, n) } : {}
 	};
 }
-//#endregion
-//#region src/model.ts
 function Me(e, t) {
 	if (!Array.isArray(e) || e.some((e) => typeof e != "string" || !e.trim() || e.length > 512)) throw Error(`${t}: use a list of non-empty strings`);
 	return [...new Set(e.map((e) => e.trim()))];
@@ -733,8 +728,6 @@ function ze(e, t, n) {
 		walking: r
 	} : void 0;
 }
-//#endregion
-//#region src/localize.ts
 var Be = {
 	departures: "Departures",
 	commute: "Time to leave",
@@ -879,8 +872,6 @@ function Y(e, t, n) {
 		...r === "12" ? { hour12: !0 } : r === "24" ? { hour12: !1 } : {}
 	}).format(new Date(e));
 }
-//#endregion
-//#region src/subscription.ts
 function Ue(e, t) {
 	return e.coverage?.metadata_expires_at && Date.parse(e.coverage.metadata_expires_at) <= t ? {
 		status: "unavailable",
@@ -966,8 +957,6 @@ function Je(e, t, n) {
 		a && (a = !1, i.remove(n) && r.delete(t));
 	};
 }
-//#endregion
-//#region src/styles.ts
 var Ye = o`
   :host {
     display: block;
@@ -1356,8 +1345,6 @@ var Ye = o`
 		return this.ut = o, rt(e, c), A;
 	}
 });
-//#endregion
-//#region src/editor.ts
 function ct(e) {
 	return JSON.stringify(e, (e, t) => {
 		if (typeof t != "object" || !t || Array.isArray(t)) return t;
@@ -1535,8 +1522,6 @@ var lt = class extends R {
 	}
 };
 customElements.get("ovapi-card-editor") || customElements.define("ovapi-card-editor", lt);
-//#endregion
-//#region src/cards.ts
 var ut = class extends R {
 	static styles = Ye;
 	config;
@@ -1766,8 +1751,6 @@ var ut = class extends R {
 		return !0;
 	}
 };
-//#endregion
-//#region src/index.ts
 for (let [e, t, n, r] of [[
 	"ovapi-departures-card",
 	ut,
@@ -1785,4 +1768,3 @@ for (let [e, t, n, r] of [[
 	preview: !0,
 	documentationURL: "https://github.com/DevSecNinja/lovelace-ovapi"
 });
-//#endregion
