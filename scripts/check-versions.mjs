@@ -132,6 +132,21 @@ export function checkVersions(
       );
     }
   }
+  // @axe-core/playwright peers on any playwright-core, so without the
+  // package.json override a lock refresh hoists a newer copy next to the one
+  // @playwright/test pins and the two Page types stop matching.
+  assert.equal(
+    pkg.overrides?.["playwright-core"],
+    "$@playwright/test",
+    "Override playwright-core to $@playwright/test",
+  );
+  assert.deepEqual(
+    Object.entries(lock.packages)
+      .filter(([path]) => path.endsWith("node_modules/playwright-core"))
+      .map(([path, entry]) => [path, entry.version]),
+    [["node_modules/playwright-core", pkg.devDependencies["@playwright/test"]]],
+    "Lock exactly one playwright-core matching @playwright/test",
+  );
   for (const [tool, version] of Object.entries(mise.tools))
     exact(version, `mise ${tool}`);
   exact(mise.min_version, "mise minimum");
