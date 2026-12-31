@@ -1,6 +1,7 @@
 node_modules/
 coverage/
 test-results/
+test-results.xml
 playwright-report/
 .venv/
 .ha-e2e/
