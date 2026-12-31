@@ -22,7 +22,7 @@ jobs:
     uses: DevSecNinja/.github/.github/workflows/lint.yml@46408b74c0c0d9927c42ae8b69d690d5548f2dba # v6.3.0
     with:
       # renovate: datasource=github-releases depName=jdx/mise
-      mise-version: "2026.12.6"
+      mise-version: "2026.12.10"
       lint-fail-on-error: true
       lint-go: false
       lint-yamllint: false
