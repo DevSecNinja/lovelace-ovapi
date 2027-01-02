@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.1](https://github.com/DevSecNinja/lovelace-ovapi/compare/v0.2.0...v0.2.1) (2027-01-02)
+
+
+### 🐛 Bug Fixes
+
+* **build:** drop rolldown debug comments from the bundle ([#124](https://github.com/DevSecNinja/lovelace-ovapi/issues/124)) ([89f9c53](https://github.com/DevSecNinja/lovelace-ovapi/commit/89f9c53eb50273dd9b19670830352239a0d34788))
+* **ci:** drop the workflow-level write grant from config-sync ([#110](https://github.com/DevSecNinja/lovelace-ovapi/issues/110)) ([d600af5](https://github.com/DevSecNinja/lovelace-ovapi/commit/d600af5bbc0cc1772f70344ab83748a3df95f75b))
+* **deps:** pin playwright-core to @playwright/test ([#122](https://github.com/DevSecNinja/lovelace-ovapi/issues/122)) ([92963bd](https://github.com/DevSecNinja/lovelace-ovapi/commit/92963bd99d8ad8d416c88eb9443691ff0839b458))
+* **deps:** update dependency vite to v8.3.7 [security] ([#115](https://github.com/DevSecNinja/lovelace-ovapi/issues/115)) ([c694914](https://github.com/DevSecNinja/lovelace-ovapi/commit/c6949140865fab790c792d2bfdbce6cd068d763e))
+
 ## [0.2.0](https://github.com/DevSecNinja/lovelace-ovapi/compare/v0.1.0...v0.2.0) (2026-11-08)
 
 
